@@ -87,4 +87,4 @@ Educational portfolio prototype, not production identity infrastructure. It does
 
 ## Attribution
 
-Original academic FR01 contributor: Hasan Alzangana. This independent, AI-assisted redevelopment is a portfolio learning exercise and does not claim authorship of the original team project or include its proprietary course materials.
+Original academic FR01 contributor: Hasan Alzangana. This is a portfolio learning exercise and does not claim authorship of the original team project or include its proprietary course materials.
